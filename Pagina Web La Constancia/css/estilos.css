@@ -1,0 +1,874 @@
+
+/* =================================
+   CONFIGURACION GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8faf7;
+    color: #26352b;
+    line-height: 1.7;
+}
+
+:root {
+    --verde: #245c3a;
+    --verde-oscuro: #173c29;
+    --verde-claro: #e8f0e7;
+    --tierra: #b78a5b;
+    --blanco: #ffffff;
+}
+
+
+/* =================================
+   ENCABEZADO
+================================= */
+
+.encabezado {
+    background: var(--blanco);
+    min-height: 76px;
+    padding: 12px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--verde);
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo-icono {
+    background: var(--verde);
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.navegacion {
+    display: flex;
+    gap: 28px;
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: #34483a;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navegacion a:hover {
+    color: var(--tierra);
+}
+
+.menu-boton {
+    display: none;
+    background: var(--verde);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   PORTADA PRINCIPAL
+================================= */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+
+    background:
+        linear-gradient(
+            rgba(15, 45, 30, 0.65),
+            rgba(15, 45, 30, 0.65)
+        ),
+        url("../imagenes/diadelejido.png") center/cover no-repeat;
+
+    background-color: #345b40;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-contenido {
+    max-width: 650px;
+    color: white;
+}
+
+.etiqueta,
+.subtitulo {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 520px;
+    color: #edf3ed;
+    margin-bottom: 30px;
+}
+
+.boton-principal {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--verde);
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-principal:hover {
+    background: #e2ebdf;
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   PRESENTACION
+================================= */
+
+.presentacion {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.subtitulo {
+    color: var(--tierra);
+}
+
+.texto-presentacion h2,
+.titulo-seccion h2 {
+    color: var(--verde-oscuro);
+    font-size: 32px;
+    line-height: 1.25;
+    margin: 14px 0 20px;
+}
+
+.texto-presentacion p {
+    margin-bottom: 15px;
+    color: #59645b;
+}
+
+.imagen-presentacion img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* =================================
+   SECTORES COMUNITARIOS
+================================= */
+
+.sectores {
+    background: var(--verde-claro);
+    padding: 85px 7%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.titulo-seccion p {
+    color: #68746b;
+}
+
+.tarjetas {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.10);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 23px;
+}
+
+.numero {
+    color: var(--tierra);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    color: var(--verde);
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.tarjeta p {
+    color: #52645a;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   SENSIBILIZACION
+================================= */
+
+.sensibilizacion {
+    background: var(--verde-oscuro);
+    padding: 85px 25px;
+    text-align: center;
+    color: white;
+}
+
+.sensibilizacion-contenido {
+    max-width: 750px;
+    margin: auto;
+}
+
+.sensibilizacion h2 {
+    font-size: 34px;
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+.sensibilizacion p {
+    color: #d9e6da;
+    margin-bottom: 30px;
+}
+
+.boton-secundario {
+    display: inline-block;
+    color: var(--verde-oscuro);
+    background: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   PIE DE PAGINA
+================================= */
+
+.pie-pagina {
+    background: #102b1d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.pie-pagina h3 {
+    margin-bottom: 10px;
+}
+
+.pie-pagina p {
+    color: #d1dfd3;
+    font-size: 14px;
+}
+
+.pie-pagina small {
+    display: block;
+    margin-top: 20px;
+    color: #aebdaf;
+}
+
+
+/* =================================
+   DISPOSITIVOS MOVILES
+================================= */
+
+@media (max-width: 850px) {
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .presentacion {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .encabezado {
+        padding: 12px 5%;
+    }
+
+    .menu-boton {
+        display: block;
+    }
+
+    .navegacion {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 8px 12px rgba(0,0,0,0.08);
+    }
+
+    .navegacion.activo {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .presentacion {
+        grid-template-columns: 1fr;
+        padding: 60px 25px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-seccion h2,
+    .sensibilizacion h2 {
+        font-size: 27px;
+    }
+}
+
+/* INTRODUCCION */
+
+.introduccion {
+    max-width: 950px;
+    margin: auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.introduccion h2 {
+    font-size: 34px;
+    color: var(--verde-oscuro);
+    margin: 15px 0;
+}
+
+.introduccion p {
+    margin: 12px 0;
+    color: #59645b;
+}
+
+
+/* HISTORIA */
+
+.contenido-historia {
+    padding: 75px 7%;
+    background: white;
+}
+
+.historia-imagen {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.historia-imagen img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.historia-texto {
+    max-width: 900px;
+    margin: auto;
+    color: #59645b;
+}
+
+.historia-texto p {
+    margin: 18px 0;
+}
+
+
+/* LINEA DEL TIEMPO */
+
+.linea-tiempo {
+    max-width: 950px;
+    margin: 50px auto 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.evento {
+    border-left: 4px solid var(--tierra);
+    background: #f4f6f0;
+    padding: 22px;
+    border-radius: 7px;
+}
+
+.evento span {
+    color: var(--verde);
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.evento h3 {
+    margin: 10px 0;
+}
+
+
+/* ECONOMIA */
+
+.economia {
+    padding: 80px 7%;
+}
+
+.nota-historica {
+    max-width: 900px;
+    margin: 40px auto 0;
+    padding: 25px;
+    background: var(--verde-claro);
+    border-radius: 10px;
+}
+
+.nota-historica h3 {
+    color: var(--verde);
+    margin-bottom: 10px;
+}
+
+
+/* MAPA COMUNITARIO */
+
+.mapa-comunitario {
+    max-width: 850px;
+    margin: 50px auto 0;
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.mapa-comunitario img {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+
+/* SENSIBILIZACION */
+
+.propuestas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.propuestas article {
+    padding: 22px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 10px;
+}
+
+.propuestas h3 {
+    margin-bottom: 12px;
+}
+
+
+/* FUENTES */
+
+.fuentes {
+    padding: 80px 7%;
+    background: #f4f6f0;
+}
+
+.lista-fuentes {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.lista-fuentes article {
+    background: white;
+    padding: 23px;
+    border-radius: 9px;
+    border: 1px solid #e5e9e2;
+}
+
+.lista-fuentes h3 {
+    color: var(--verde);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.lista-fuentes p {
+    color: #647066;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.lista-fuentes a {
+    color: var(--verde);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* ADAPTACION MOVIL */
+
+@media (max-width: 700px) {
+
+    .linea-tiempo {
+        grid-template-columns: 1fr;
+    }
+
+    .propuestas {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-fuentes {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Evita que el contenido quede pegado a los bordes */
+section {
+    padding-left: 7%;
+    padding-right: 7%;
+}
+
+/* Mantiene el texto en un ancho cómodo de lectura */
+section p,
+section h2,
+section h3 {
+    max-width: 1000px;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 768px) {
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+/* TARJETAS DE LOS SECTORES */
+.tarjeta-sector {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #527a52;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-sector:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-sector h3 {
+    color: #355e3b;
+    margin-bottom: 12px;
+}
+
+/* ORGANIZACIÓN DE LAS TARJETAS */
+.sectores-contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* TARJETAS DE SENSIBILIZACIÓN */
+.propuestas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.propuestas > div {
+    background-color: #edf3e9;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 768px) {
+    .sectores-contenedor,
+    .propuestas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TARJETAS GENERALES */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta h3 {
+    color: #355e3b;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    line-height: 1.7;
+}
+
+.tarjeta-contenido {
+    padding: 22px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+/* TARJETAS DE SENSIBILIZACIÓN */
+.propuestas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.propuestas article {
+    background-color: #edf3e9;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #527a52;
+}
+
+.propuestas h3 {
+    color: #355e3b;
+    margin-bottom: 12px;
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 768px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .propuestas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* LINEA DEL TIEMPO */
+.linea-tiempo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.evento {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border-bottom: 4px solid #527a52;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.evento span {
+    display: inline-block;
+    color: #527a52;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.evento h3 {
+    margin-bottom: 10px;
+    color: #355e3b;
+}
+
+.evento p {
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .linea-tiempo {
+        grid-template-columns: 1fr;
+    }
+}
+/* IMAGEN DEL TERRITORIO */
+.imagen-territorio {
+    margin: 45px auto 0;
+    max-width: 900px;
+    text-align: center;
+}
+
+.imagen-territorio img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.imagen-territorio p {
+    line-height: 1.7;
+}
+
+/* FOTOGRAFÍA HISTÓRICA: CHIMENEA */
+.historia-imagen {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.historia-imagen img {
+    display: block;
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 14px;
+    margin: 0 auto;
+}
+
+/* MAPA DE LA COMUNIDAD */
+.mapa-comunitario {
+    max-width: 950px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.mapa-comunitario img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+    border-radius: 14px;
+    margin: 20px auto;
+}
+
+/* FOTOGRAFÍA DEL PUENTE */
+.imagen-territorio {
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.imagen-territorio img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 14px;
+    margin: 20px auto;
+}
+
+/* DESCRIPCIONES DE LAS IMÁGENES */
+.historia-imagen small,
+.mapa-comunitario small,
+.imagen-territorio small {
+    display: block;
+    margin-top: 10px;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 768px) {
+    .historia-imagen,
+    .mapa-comunitario,
+    .imagen-territorio {
+        width: 100%;
+        padding: 0 10px;
+    }
+}
+
+/* CORREGIR TEXTO DE LAS TARJETAS DE SENSIBILIZACIÓN */
+.sensibilizacion .propuestas p {
+    color: #34483b;
+    opacity: 1;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+.sensibilizacion .propuestas h3 {
+    color: #245c3a;
+}
